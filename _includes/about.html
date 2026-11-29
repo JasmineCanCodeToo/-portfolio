@@ -1,4 +1,11 @@
 <!-- About Section -->
+<style>
+.skill-group { margin: 14px 0 4px; }
+.skill-group-label { color: #fff; font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+.skill-chip { display: inline-block; background: #fff; color: #260C1A; border-radius: 16px; padding: 4px 12px; margin: 3px; font-size: 14px; font-weight: 600; }
+.resume-button-solid { background-color: #260C1A !important; border-color: #260C1A !important; color: #fff !important; }
+.resume-button-solid:hover, .resume-button-solid:focus { background-color: #3a1a2e !important; border-color: #3a1a2e !important; color: #fff !important; }
+</style>
 <section class="success" id="about">
   <div class="container">
     <div class="row">
@@ -10,7 +17,6 @@
     <div class="row">
       <div class="col-lg-12">
 
-        <!-- The only thing you have to edit here is the first sentence. Replace the years of experience and industry type with your own info. -->
        <p>My career has been shaped by a curiosity about how technology works, why problems happen, and what can be done to prevent them. Working in healthcare
 technology has strengthened my understanding of how important reliable systems, accurate information, and security are to everyday operations.</p>
 
@@ -22,22 +28,41 @@ and protecting sensitive information.</p>
 through cybersecurity projects and threat intelligence research. This portfolio reflects my professional experience, technical growth, and commitment to
 learning.</p>
 
-        <!-- This skills section already matches your resume, so no need to edit these unless you have more to add. Remember, these should be your TOP skills,
-not every skill! -->
         <h3>Skills & Expertise</h3>
-          <p><strong>Languages:</strong> Python, SQL (BigQuery, MySQL)<br>
-              <strong>Tools:</strong> ServiceNow, Linux, Windows, SIEM (Splunk), Network Protocol Analyzers (Wireshark, Tcpdump, Nmap), IDS/IPS (Suricata)<br>
-              <strong>Security Practices:</strong> Information Security, Network Security (NDR), Vulnerability Assessment, Threat Analysis, Log Analysis,
-Identity & Access Management (IAM), Security Frameworks and Controls (NIST)<br>
-              <strong>Software Platforms:</strong> Microsoft 365, Epic EMR (Humility House), Google Workspace, ServiceNow, Okta, Slack, Microsoft Teams, Outlook, Zoom, DataDog,
-Confluence<br>
-              <strong>Strengths:</strong> Problem-Solving, Collaboration, Attention to Detail, Technical Documentation, Workflow Optimization, Analytical
-Thinking</p>
+        <div class="skill-group">
+          <p class="skill-group-label">Languages</p>
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+        <div class="skill-group">
+          <p class="skill-group-label">Tools</p>
+          <span class="skill-chip">Splunk</span>
+          <span class="skill-chip">Wireshark</span>
+          <span class="skill-chip">Nmap</span>
+          <span class="skill-chip">Suricata</span>
+          <span class="skill-chip">Linux</span>
+          <span class="skill-chip">Windows</span>
+          <span class="skill-chip">ServiceNow</span>
+        </div>
+        <div class="skill-group">
+          <p class="skill-group-label">Security</p>
+          <span class="skill-chip">IAM</span>
+          <span class="skill-chip">NIST CSF</span>
+          <span class="skill-chip">Vulnerability Assessment</span>
+          <span class="skill-chip">Threat Analysis</span>
+          <span class="skill-chip">Log Analysis</span>
+        </div>
+        <div class="skill-group">
+          <p class="skill-group-label">Platforms</p>
+          <span class="skill-chip">Microsoft 365</span>
+          <span class="skill-chip">Okta</span>
+          <span class="skill-chip">Epic EMR (Humility House)</span>
+          <span class="skill-chip">Google Workspace</span>
+        </div>
       </div>
       <div class="col-lg-8 col-lg-offset-2 text-center">
 
-        <!-- Replace the Rick Roll below with a link to your resume. Ideally this would be a pdf version, or a 'view only' version of your resume. -->
-      <a href="{{ '/Jasmine Sullivans Resume.pdf' | relative_url }}" target="_blank" class="btn btn-lg btn-outline resume-button">
+      <a href="{{ '/Jasmine Sullivans Resume.pdf' | relative_url }}" target="_blank" class="btn btn-lg resume-button-solid">
           View Resume
 
         </a>
