@@ -6,4 +6,8 @@ img: incident.png
 alt: image-alt
 project-url: https://docs.google.com/document/d/1hLK0C83tvvdkixAHj2KYdKilDUS5eIoO7LWKq7G93LI/edit?usp=sharing
 description: Identified DDoS attack, scope of incident, potential network vulnerabilities and protection measures, and properly documented analysis and recovery plans in order to restore normal operations and maintain alignment with NIST CSF best practices.
+summary: Traced an ICMP flood attack, documented the scope, and restored normal operations.
+tags:
+  - NIST CSF 2.0
+  - DoS analysis
 ---

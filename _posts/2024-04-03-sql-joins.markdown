@@ -9,4 +9,8 @@ alt: image-alt
 project-url: "https://docs.google.com/document/d/17OlnDMPSKe4tQCQizA22Q-fV9KSV2XTB/edit?usp=sharing"
 
 description:  Implemented various JOIN commands (inner, left, right, self, and cross) in MySQL, utilizing UNION and UNION ALL to efficiently combine and query data from multiple tables.
+summary: Combined and queried data across tables with JOINs, UNION, and UNION ALL in MySQL.
+tags:
+  - MySQL
+  - SQL JOINs
 ---
