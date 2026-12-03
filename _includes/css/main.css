@@ -190,7 +190,7 @@ section h2 {
 
 section.success {
     color: #fff;
-    background: #{{ site.color.primary }};
+    background: #D14A38;
 }
 section.success h2, section.success h3, section.success p { color: #fff; }
 
