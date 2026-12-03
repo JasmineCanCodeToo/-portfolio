@@ -89,7 +89,7 @@ hr.star-primary:after {
 header {
     text-align: center;
     color: #fff;
-        background: #260C1A;
+        background: #{{ site.color.primary }};
 }
 
 header .container {
@@ -190,7 +190,7 @@ section h2 {
 
 section.success {
     color: #fff;
-    background: #260C1A;
+    background: #{{ site.color.primary }};
 }
 section.success h2, section.success h3, section.success p { color: #fff; }
 
